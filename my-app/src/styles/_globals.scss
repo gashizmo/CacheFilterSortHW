@@ -1,0 +1,13 @@
+* {
+    font-family: $font-main;
+    color: $color-text;
+}
+
+body {
+    background-color: $color-primary;
+}
+
+.main-container {
+    width: $container-width;
+    margin: 0 auto;
+}
